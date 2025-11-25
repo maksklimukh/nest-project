@@ -1,0 +1,141 @@
+.calendar-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.calendar-container {
+  background: #f8f9fa;
+}
+
+.calendar-wrapper {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Calendar styles override */
+.rbc-calendar {
+  background: white;
+  border-radius: 10px;
+}
+
+.rbc-header {
+  padding: 1rem;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.rbc-today {
+  background-color: #e3f2fd !important;
+}
+
+.rbc-off-range-bg {
+  background-color: #f8f9fa;
+}
+
+.rbc-day-bg.rbc-today {
+  background-color: #e3f2fd;
+}
+
+.rbc-event {
+  background-color: #667eea !important;
+  border-color: #667eea !important;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.rbc-event:hover {
+  background-color: #764ba2 !important;
+  border-color: #764ba2 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.rbc-event:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+}
+
+.rbc-selected {
+  background-color: #764ba2 !important;
+  border-color: #764ba2 !important;
+}
+
+.rbc-toolbar {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.rbc-toolbar button {
+  color: #667eea;
+  border-color: #667eea;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.rbc-toolbar button:hover {
+  background-color: #667eea;
+  color: white;
+  border-color: #667eea;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.rbc-toolbar button.rbc-active {
+  background-color: #667eea;
+  color: white;
+  border-color: #667eea;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.rbc-toolbar-label {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #495057;
+}
+
+.rbc-time-slot {
+  border-top-color: #e9ecef;
+}
+
+.rbc-time-header-content {
+  border-left-color: #e9ecef;
+}
+
+.rbc-time-content {
+  border-top-color: #e9ecef;
+}
+
+.rbc-day-slot .rbc-time-slot {
+  border-top-color: #f8f9fa;
+}
+
+.rbc-agenda-view table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.rbc-agenda-view tbody > tr > td {
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.rbc-agenda-view tbody > tr:hover {
+  background-color: #f8f9fa;
+}
+
+.rbc-agenda-date-cell,
+.rbc-agenda-time-cell {
+  color: #667eea;
+  font-weight: 600;
+}
+
